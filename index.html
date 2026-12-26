@@ -191,6 +191,41 @@ footer{background:#0d1526;color:#b9c3d4;padding:26px 0;text-align:center;font-si
 .pyr .y{font-size:25px;fill:#fbeeda;font-weight:500}
 .pyr a:hover polygon{filter:brightness(1.12)}
 @media(max-width:760px){.pyr{margin:28px auto 48px}.pyr .cap{font-size:16px}.pyr text{font-size:34px}.pyr .n{font-size:46px}.pyr .y{font-size:30px}}
+.ask-form,.done{position:relative;max-width:820px;margin:44px auto 0;background:var(--ivory);color:var(--navy);padding:40px 44px 44px;text-align:left;box-shadow:0 40px 70px -40px rgba(0,0,0,.8);border-top:4px solid var(--copper)}
+.ask-form{display:grid;grid-template-columns:1fr 1fr;gap:24px 28px}
+.ask-form[hidden],.done[hidden]{display:none}
+.ask-form .full{grid-column:1/-1}
+.fr label{display:block;font-weight:700;font-size:16px;margin-bottom:6px}
+.fr em,.fr i{font-style:normal;font-size:12px;font-weight:700;margin-left:10px;padding:2px 8px;vertical-align:1px}
+.fr em{background:var(--copper-dark);color:#fff}.fr i{border:1px solid var(--mid);color:var(--mid);padding:1px 7px}
+.fr input,.fr textarea{display:block;width:100%;font:500 16px/1.7 var(--serif);color:var(--navy);background:#fff;border:1px solid #8c8577;border-radius:0;padding:11px 14px;-webkit-appearance:none;appearance:none}
+.fr textarea{resize:vertical}
+.fr input:focus-visible,.fr textarea:focus-visible,.agree input:focus-visible,.agree button:focus-visible,.send .btn:focus-visible,#polClose:focus-visible{outline:3px solid var(--copper);outline-offset:2px}
+.hint{font-size:14px;color:var(--mid);margin-top:6px;line-height:1.7}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.agree{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 10px;font-size:15px}
+.agree input{width:20px;height:20px;accent-color:var(--copper-dark)}
+.agree label{cursor:pointer;padding:6px 0}
+.agree button{font:inherit;background:none;border:0;padding:6px 0;color:var(--copper-dark);text-decoration:underline;cursor:pointer}
+.send{text-align:center}
+.contact .send .btn{margin:0;border:0;font-family:inherit;cursor:pointer}
+.send .btn:disabled{opacity:.6;cursor:default}
+.st{font-size:15px;font-weight:700;color:var(--copper-dark);line-height:1.7}.st:not(:empty){margin-top:16px}
+.done{text-align:center}.done:focus{outline:none}.done h3{font-size:24px;font-weight:900;margin-bottom:10px}
+#pol{width:min(720px,calc(100% - 32px));max-height:82vh;margin:auto;border:0;padding:0;background:var(--ivory);color:var(--navy)}
+#pol::backdrop{background:rgba(12,18,32,.72)}
+.pb{padding:36px 36px 44px;font-size:15px;line-height:1.85}
+.pb h3{font-size:22px;font-weight:900;margin-bottom:16px}.pb h4{font-size:16px;font-weight:700;margin:24px 0 6px}.pb p{margin-bottom:8px}
+#polClose{position:sticky;top:12px;float:right;width:44px;height:44px;font:700 24px/1 var(--serif);background:var(--navy);color:#fff;border:0;cursor:pointer}
+@media(max-width:760px){.ask-form,.done{padding:28px 20px 32px;margin-top:34px}.ask-form{grid-template-columns:1fr;gap:20px}.pb{padding:24px 20px 32px}}
+.contact .ask-form p,.contact .done p{color:inherit;margin-bottom:0}.contact .ask-form .st{color:var(--copper-dark)}
+.topic{border:0;min-width:0}
+.topic legend{font-weight:700;font-size:16px;margin-bottom:6px;padding:0}
+.topic div{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px}
+.topic div label{display:flex;align-items:center;gap:12px;margin:0;padding:12px 14px;background:#fff;border:1px solid #8c8577;font-weight:500;cursor:pointer}
+.topic div label:has(:checked){border-color:var(--copper-dark);box-shadow:inset 0 0 0 1px var(--copper-dark);background:#fbeeda;font-weight:700}
+.topic div input,.topic div input:focus-visible{-webkit-appearance:auto;appearance:auto;width:20px;height:20px;flex:none;margin:0;padding:0;accent-color:var(--copper-dark)}
+@media(max-width:760px){.topic div{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -232,7 +267,7 @@ footer{background:#0d1526;color:#b9c3d4;padding:26px 0;text-align:center;font-si
   <div class="wrap">
     <h2><span class="nb">会社の成長に、</span><span class="nb">いま必要なものを</span><span class="nb">お選びください。</span></h2>
     <div class="pyr">
-      <p class="cap">会社の年商から見る、ご支援の目安</p>
+      <p class="cap"><span class="nb">会社の年商から見る、</span><span class="nb">ご支援の目安</span></p>
       <svg viewBox="0 0 720 620" role="group" aria-label="年商の目安。新規事業立ち上げ支援は1,000億円まで全体、COO/CHRO代行は1億から100億円、ひとり社長顧問は1億円まで">
         <defs>
           <linearGradient id="p1" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#5f310d"/><stop offset=".55" stop-color="#8f521f"/><stop offset="1" stop-color="#b87434"/></linearGradient>
@@ -307,11 +342,52 @@ footer{background:#0d1526;color:#b9c3d4;padding:26px 0;text-align:center;font-si
   <div class="wrap">
     <h2><span class="nb">どれか迷ったら、</span><span class="nb">そのままお話しください。</span></h2>
     <p><span class="nb">会社をどう伸ばしたいか、から</span><span class="nb">一緒に整理します。</span></p>
-    <a class="btn" href="https://nitoryu.net/#top-contact" target="_blank" rel="noopener">無料で相談する</a>
+    <form class="ask-form" id="askForm">
+      <div class="fr"><label for="f-nm">お名前<em>必須</em></label><input id="f-nm" name="person" type="text" autocomplete="name" maxlength="60" required></div>
+      <div class="fr"><label for="f-em">メールアドレス<em>必須</em></label><input id="f-em" name="email" type="email" autocomplete="email" maxlength="120" required></div>
+      <div class="fr full"><label for="f-co">会社名<i>任意</i></label><input id="f-co" name="company" type="text" autocomplete="organization" maxlength="100"></div>
+      <fieldset class="fr full topic"><legend>ご相談したいこと<em>必須</em></legend><div>
+        <label><input type="radio" name="topic" value="新規事業立ち上げ支援" required>新規事業立ち上げ支援</label>
+        <label><input type="radio" name="topic" value="COO/CHRO代行">COO/CHRO代行</label>
+        <label><input type="radio" name="topic" value="ひとり社長顧問">ひとり社長顧問</label>
+        <label><input type="radio" name="topic" value="まだ決まっていない">まだ決まっていない</label>
+      </div></fieldset>
+      <div class="fr full"><label for="f-ms">ご相談内容<i>任意</i></label><textarea id="f-ms" name="message" rows="5" maxlength="2000"></textarea></div>
+      <div class="hp" aria-hidden="true"><label>この欄は空のままにしてください<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+      <div class="agree full"><input id="f-ok" type="checkbox" required><label for="f-ok">個人情報の取扱いに同意する</label><button type="button" id="polOpen">プライバシーポリシー</button></div>
+      <div class="full send"><button class="btn" type="submit">無料で相談する</button><p class="st" role="status" aria-live="polite"></p></div>
+    </form>
+    <div class="done" id="askDone" tabindex="-1" hidden><h3>お問い合わせを受け付けました</h3><p>内容を確認のうえ、ご入力のメールアドレスへご連絡します。</p></div>
   </div>
 </section>
 </main>
 
+<dialog id="pol" aria-labelledby="polT"><div class="pb"><button type="button" id="polClose" aria-label="閉じる">×</button><h3 id="polT">プライバシーポリシー</h3><p>二刀流株式会社（以下，「当社」といいます。）は、本ウェブサイト上で提供するサービス（以下,「本サービス」といいます。）におけるユーザーの個人情報の取扱いについて、以下のとおりプライバシーポリシー（以下、「本ポリシー」といいます。）を定めます。</p><h4>第1条（個人情報）</h4><p>「個人情報」とは、個人情報保護法にいう「個人情報」を指すものとし、生存する個人に関する情報であって、当該情報に含まれる氏名、生年月日、住所、電話番号、連絡先その他の記述等により特定の個人を識別できる情報及び容貌、指紋、声紋にかかるデータ、及び健康保険証の保険者番号などの当該情報単体から特定の個人を識別できる情報（個人識別情報）を指します。</p><h4>第2条（個人情報の収集方法）</h4><p>当社は、ユーザーが利用登録をする際に氏名、生年月日、住所、電話番号、メールアドレス、銀行口座番号、クレジットカード番号、運転免許証番号などの個人情報をお尋ねすることがあります。また、ユーザーと提携先などとの間でなされたユーザーの個人情報を含む取引記録や決済に関する情報を、当社の提携先（情報提供元、広告主、広告配信先などを含みます。以下、｢提携先｣といいます。）などから収集することがあります。</p><h4>第3条（個人情報を収集・利用する目的）</h4><p>当社が個人情報を収集・利用する目的は、以下のとおりです。</p><p>1.当社サービスの提供・運営のため</p><p>2.ユーザーからのお問い合わせに回答するため（本人確認を行うことを含む）</p><p>3.ユーザーが利用中のサービスの新機能、更新情報、キャンペーン等及び当社が提供する他のサービスの案内のメールを送付するため</p><p>4.メンテナンス、重要なお知らせなど必要に応じたご連絡のため</p><p>5.利用規約に違反したユーザーや、不正・不当な目的でサービスを利用しようとするユーザーの特定をし、ご利用をお断りするため</p><p>6.ユーザーにご自身の登録情報の閲覧や変更、削除、ご利用状況の閲覧を行っていただくため</p><p>7.有料サービスにおいて、ユーザーに利用料金を請求するため</p><p>8.上記の利用目的に付随する目的</p><h4>第4条（利用目的の変更）</h4><p>1.当社は、利用目的が変更前と関連性を有すると合理的に認められる場合に限り、個人情報の利用目的を変更するものとします。</p><p>2.利用目的の変更を行った場合には、変更後の目的について、当社所定の方法により、ユーザーに通知し、または本ウェブサイト上に公表するものとします。</p><h4>第5条（個人情報の第三者提供）</h4><p>1.当社は，次に掲げる場合を除いて、あらかじめユーザーの同意を得ることなく、第三者に個人情報を提供することはありません。ただし、個人情報保護法その他の法令で認められる場合を除きます。</p><p>(1)人の生命、身体または財産の保護のために必要がある場合であって、本人の同意を得ることが困難であるとき</p><p>(2)公衆衛生の向上または児童の健全な育成の推進のために特に必要がある場合であって、本人の同意を得ることが困難であるとき</p><p>(3)国の機関もしくは地方公共団体またはその委託を受けた者が法令の定める事務を遂行することに対して協力する必要がある場合であって、本人の同意を得ることにより当該事務の遂行に支障を及ぼすおそれがあるとき</p><p>(4)予め次の事項を告知あるいは公表し、かつ当社が個人情報保護委員会に届出をしたとき</p><p>ⅰ.利用目的に第三者への提供を含むこと</p><p>ⅱ.第三者に提供されるデータの項目</p><p>ⅲ.第三者への提供の手段または方法</p><p>ⅳ.本人の求めに応じて個人情報の第三者への提供を停止すること</p><p>ⅴ.本人の求めを受け付ける方法</p><p>2.前項の定めにかかわらず、次に掲げる場合には、当該情報の提供先は第三者に該当しないものとします。</p><p>(1)当社が利用目的の達成に必要な範囲内において個人情報の取扱いの全部または一部を委託する場合</p><p>(2)合併その他の事由による事業の承継に伴って個人情報が提供される場合</p><p>(3)個人情報を特定の者との間で共同して利用する場合であって、その旨並びに共同して利用される個人情報の項目、共同して利用する者の範囲、利用する者の利用目的および当該個人情報の管理について責任を有する者の氏名または名称について、あらかじめ本人に通知し、または本人が容易に知り得る状態に置いた場合</p><h4>第6条（個人情報の開示）</h4><p>1.当社は、本人から個人情報の開示を求められたときは、本人に対し、遅滞なくこれを開示します。ただし、開示することにより次のいずれかに該当する場合は、その全部または一部を開示しないこともあり、開示しない決定をした場合には、その旨を遅滞なく通知します。なお、個人情報の開示に際しては、1件あたり1,000円の手数料を申し受けます。</p><p>(1)本人または第三者の生命、身体、財産その他の権利利益を害するおそれがある場合</p><p>(2)当社の業務の適正な実施に著しい支障を及ぼすおそれがある場合</p><p>(3)その他法令に違反することとなる場合</p><p>2.前項の定めにかかわらず、履歴情報および特性情報などの個人情報以外の情報については、原則として開示いたしません。</p><h4>第7条（個人情報の訂正および削除）</h4><p>1.ユーザーは、当社の保有する自己の個人情報が誤った情報である場合には、当社が定める手続きにより、当社に対して個人情報の訂正、追加または削除（以下、「訂正等」といいます。）を請求することができます。</p><p>2.当社は、ユーザーから前項の請求を受けてその請求に応じる必要があると判断した場合には、遅滞なく、当該個人情報の訂正等を行うものとします。</p><p>3.当社は、前項の規定に基づき訂正等を行った場合、または訂正等を行わない旨の決定をしたときは遅滞なく、これをユーザーに通知します。</p><h4>第8条（個人情報の利用停止等）</h4><p>1.当社は、本人から、個人情報が、利用目的の範囲を超えて取り扱われているという理由、または不正の手段により取得されたものであるという理由により、その利用の停止または消去（以下、「利用停止等」といいます。）を求められた場合には、遅滞なく必要な調査を行います。</p><p>2.前項の調査結果に基づき、その請求に応じる必要があると判断した場合には、遅滞なく、当該個人情報の利用停止等を行います。</p><p>3.当社は、前項の規定に基づき利用停止等を行った場合、または利用停止等を行わない旨の決定をしたときは、遅滞なく、これをユーザーに通知します。</p><p>4.前2項にかかわらず、利用停止等に多額の費用を有する場合その他利用停止等を行うことが困難な場合であって、ユーザーの権利利益を保護するために必要なこれに代わるべき措置をとれる場合は、この代替策を講じるものとします。</p><h4>第9条（プライバシーポリシーの変更）</h4><p>1.本ポリシーの内容は、法令その他本ポリシーに別段の定めのある事項を除いて、ユーザーに通知することなく、変更することができるものとします。</p><p>2.当社が別途定める場合を除いて、変更後のプライバシーポリシーは、本ウェブサイトに掲載したときから効力を生じるものとします。</p><h4>第10条（お問い合わせ窓口）</h4><p>本ポリシーに関するお問い合わせは、下記の窓口までお願いいたします。</p><p>住所：東京都渋谷区上原1-3-9</p><p>社名：二刀流株式会社</p><p>代表取締役：小曽根 康晴</p><p>担当部署：経営管理部</p><p>Eメールアドレス：y.kosone@nitoryu.net</p></div></dialog>
+
 <footer><a href="https://nitoryu.net/" target="_blank" rel="noopener">二刀流株式会社</a></footer>
+<script>
+/* 送信先：Googleフォーム。id と fields が空の間は送信しない */
+var FORM={id:"1FAIpQLSdLHelrfYBcaYh-784jADfHuFP28TUbRawnfJZLV0LMcRl9Ng",fields:{person:"entry.1057341492",email:"entry.1998013993",company:"entry.1331118442",topic:"entry.250756818",message:"entry.1364071961"}};
+(function(){
+  var f=document.getElementById("askForm"),st=f.querySelector(".st"),b=f.querySelector("[type=submit]"),dlg=document.getElementById("pol"),done=document.getElementById("askDone");
+  document.getElementById("polOpen").onclick=function(){dlg.showModal()};
+  document.getElementById("polClose").onclick=function(){dlg.close()};
+  dlg.onclick=function(e){if(e.target===dlg)dlg.close()};
+  function say(t){st.textContent=t}
+  f.addEventListener("submit",function(e){
+    e.preventDefault();
+    if(f.website.value)return;
+    if(!FORM.id){say("送信先の設定前のため、送信されていません（公開前の確認用の表示です）。");return}
+    var miss=["person"].filter(function(k){return !f.elements[k].value.trim()})[0];
+    if(miss){f.elements[miss].value="";f.reportValidity();return}
+    var q=new URLSearchParams();
+    for(var k in FORM.fields)q.append(FORM.fields[k],f.elements[k].value.trim());
+    b.disabled=true;say("送信しています…");
+    fetch("https://docs.google.com/forms/d/e/"+FORM.id+"/formResponse",{method:"POST",mode:"no-cors",body:q}).then(function(){
+      f.hidden=true;done.hidden=false;done.focus();f.reset();
+    }).catch(function(){b.disabled=false;say("送信できませんでした。通信環境をご確認のうえ、もう一度お試しください。")});
+  });
+})();
+</script>
 </body>
 </html>
