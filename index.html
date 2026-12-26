@@ -183,6 +183,14 @@ footer{background:#0d1526;color:#b9c3d4;padding:26px 0;text-align:center;font-si
 .body dd .nb{text-indent:0}
 @media(max-width:760px){.body dl div{grid-template-columns:1fr}}
 @media(min-width:1101px){.svc-row{gap:28px;padding-left:36px;padding-right:36px}.svc-row .go{padding:14px 24px;gap:12px}}
+.pyr{margin:40px auto 68px;max-width:600px;text-align:center}
+.pyr .cap{font-size:18px;font-weight:700;margin-bottom:18px}
+.pyr svg{display:block;width:100%;height:auto;font-family:var(--serif);font-weight:700}
+.pyr text{fill:#fff;text-anchor:middle;font-size:30px;font-feature-settings:"palt"}
+.pyr .n{font-size:46px;font-weight:900;fill:var(--gold)}
+.pyr .y{font-size:25px;fill:#fbeeda;font-weight:500}
+.pyr a:hover polygon{filter:brightness(1.12)}
+@media(max-width:760px){.pyr{margin:28px auto 48px}.pyr .cap{font-size:16px}.pyr text{font-size:34px}.pyr .n{font-size:46px}.pyr .y{font-size:30px}}
 </style>
 </head>
 <body>
@@ -223,15 +231,28 @@ footer{background:#0d1526;color:#b9c3d4;padding:26px 0;text-align:center;font-si
 <section id="choose">
   <div class="wrap">
     <h2><span class="nb">会社の成長に、</span><span class="nb">いま必要なものを</span><span class="nb">お選びください。</span></h2>
+    <div class="pyr">
+      <p class="cap">会社の年商から見る、ご支援の目安</p>
+      <svg viewBox="0 0 720 620" role="group" aria-label="年商の目安。新規事業立ち上げ支援は1,000億円まで全体、COO/CHRO代行は1億から100億円、ひとり社長顧問は1億円まで">
+        <defs>
+          <linearGradient id="p1" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#5f310d"/><stop offset=".55" stop-color="#8f521f"/><stop offset="1" stop-color="#b87434"/></linearGradient>
+          <linearGradient id="p2"><stop stop-color="#111b30"/><stop offset=".55" stop-color="#223454"/><stop offset="1" stop-color="#3a5688"/></linearGradient>
+          <linearGradient id="p3"><stop stop-color="#0f312d"/><stop offset=".55" stop-color="#22564d"/><stop offset="1" stop-color="#437d6f"/></linearGradient>
+        </defs>
+        <a href="#s1"><polygon points="360,10 710,610 10,610" fill="url(#p1)"/><text class="n" x="360" y="140">1</text><text x="360" y="190">新規事業</text><text x="360" y="231">立ち上げ支援</text><text class="y" x="360" y="273">〜1,000億円</text></a>
+        <a href="#s2"><polygon points="217,300 503,300 585,440 135,440" fill="url(#p2)"/><text x="360" y="366"><tspan class="n" style="font-size:38px">2</tspan> COO/CHRO代行</text><text class="y" x="360" y="412">1億〜100億円</text></a>
+        <a href="#s3"><polygon points="128,452 592,452 670,586 50,586" fill="url(#p3)"/><text x="360" y="516"><tspan class="n" style="font-size:38px">3</tspan> ひとり社長顧問</text><text class="y" x="360" y="562">〜1億円</text></a>
+      </svg>
+    </div>
     <article class="svc-row d1" id="s1">
       <img class="wash" src="brush-ring.webp" width="1000" height="1000" alt="" loading="lazy">
       <div class="tag"><span class="enso"><img src="enso.webp" width="520" height="520" alt=""><b>1</b></span></div>
       <div class="body">
         <h3><span class="nb">新規事業</span><span class="nb">立ち上げ支援</span></h3>
-        <dl><div class="aim"><dt>目指す姿</dt><dd><span class="nb">「会社の次の柱になる</span><span class="nb">事業を創りたい」</span></dd></div><div><dt>課題</dt><dd><span class="nb">「何から確かめればいいか、</span><span class="nb">分からない」</span></dd></div></dl>
+        <dl><div class="aim"><dt>目指す姿</dt><dd><span class="nb">「会社の次の柱になる</span><span class="nb">事業を創りたい」</span></dd></div><div><dt>課題</dt><dd><span class="nb">「どう進めていいか分からない。</span><span class="nb">社内に、できる人もいない」</span></dd></div></dl>
         <p><span class="nb">顧客の課題の確認から、</span><span class="nb">社内の承認、立ち上げまで。</span><br><span class="nb">事業になるところまで、</span><span class="nb">一緒に進めます。</span></p>
       </div>
-      <a class="go" href="new-business.html">新規事業立ち上げ支援を見る<i aria-hidden="true">→</i></a>
+      <a class="go" href="new-business.html" target="_blank" rel="noopener">新規事業立ち上げ支援を見る<i aria-hidden="true">→</i></a>
     </article>
     <article class="svc-row d2" id="s2">
       <img class="wash" src="brush-ring.webp" width="1000" height="1000" alt="" loading="lazy">
@@ -265,7 +286,7 @@ footer{background:#0d1526;color:#b9c3d4;padding:26px 0;text-align:center;font-si
         <p class="sign"><span class="nb">二刀流株式会社</span> <span class="nb">代表取締役社長 兼 CEO</span><strong>小曽根 康晴</strong><i lang="en">Yasuharu Kosone</i></p>
         <ul class="honors">
           <li>Startup Advisor Academy 修了<span>※初代「起業参謀®アワード」受賞</span></li>
-          <li>グロービス経営大学院MBA修了<span>※上位5％の成績優秀修了者</span></li>
+          <li>グロービス経営大学院 MBA修了<span>※上位5％の成績優秀修了者</span></li>
         </ul>
       </div>
       <div class="tx">
